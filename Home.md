@@ -11,10 +11,10 @@ shown below.
 
 The repository contains the following branches with their respective descriptions below. 
 ### Main branches
-* Data
-* Two Binary SVM Classifers (offline use only)
+* Data: Recorded data using the Cyton 8-channel 32-bit board and Ultracortex Mark III Nova headset from OpenBCI. Used OpenBCI GUI and OpenViBE for data acquisition.
+* Two Binary SVM Classifers (offline use only): 
 * Online Training and Prediction
-* Cursor Control
+* Cursor Control: Has two versions, one for the Left/Right classifier and the other for the Two Binary Classifiers. 
 
 ### Supplementary branches
 * Archives and Executables
