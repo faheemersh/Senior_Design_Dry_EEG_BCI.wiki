@@ -1,5 +1,6 @@
 # Descriptions of Branches
-The repository contains the following branches with their respective descriptions below. Each repository has further instructions and documentation.
+The repository contains the following branches with their respective descriptions below. Each repository has further instructions and documentation. The files contained in this repository are the final versions of our work. The intermediate versions are not uploaded here, but can be provided upon request.
+
 ## Main branches
 * Data: Recorded data using the Cyton 8-channel 32-bit board and Ultracortex Mark III Nova headset from OpenBCI. Used OpenBCI GUI and OpenViBE for data acquisition.
 * Two Binary SVM Classifers (offline use only): Offline implementation of the online classifier, used for the analysis of recordings done with the Graz stimulation from OpenViBE's existing paradigms. 
