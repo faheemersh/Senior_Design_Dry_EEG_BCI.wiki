@@ -3,7 +3,7 @@ This guide details the procedure for running the final version of our code devel
 
 1. Setup OpenViBE if you have not already. Follow [this link](http://openvibe.inria.fr/drivers-openbci/) from OpenViBE's website or [this link](http://docs.openbci.com/3rd%20Party%20Software/03-OpenViBE) from OpenBCI's website. Their instructions have also been copied to the README of the [Custom-OpenViBE-Scenarios branch](https://github.com/faheemersh/Senior_Design_Dry_EEG_BCI/tree/Custom-OpenViBE-Scenarios) should the links be removed/changed. We used version 2.0.1.
 
-2. Turn on the Cyton Board and plug in the dongle to the computer.
+2. Turn on the Cyton Board and plug the dongle into a USB port on your computer.
 <a href="https://drive.google.com/uc?export=view&id=1j67-qf7PX4X78ROHtoZyYRjv-Qr06ktU"><img src="https://drive.google.com/uc?export=view&id=1j67-qf7PX4X78ROHtoZyYRjv-Qr06ktU" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
 3. Run the OpenViBE acquisition program. Click on connect, then play. There should be a red LED on the dongle beside the blue LED. <a href="https://drive.google.com/uc?export=view&id=1W15tFUlFO_pn1stFJ6xP6fyY_T0ZAkSM"><img src="https://drive.google.com/uc?export=view&id=1W15tFUlFO_pn1stFJ6xP6fyY_T0ZAkSM" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
