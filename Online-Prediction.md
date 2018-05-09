@@ -1,9 +1,9 @@
 # Running the Online Classifiers
 Note: this is just for the Two Binary classifiers version, the Left/Right version follows a similar procedure.
 
-1. Setup OpenViBE if you have not already. Follow [this link](http://openvibe.inria.fr/drivers-openbci/) from OpenViBE's website or [this link](http://docs.openbci.com/3rd%20Party%20Software/03-OpenViBE) from OpenBCI's website. The instructions have also been copied to the README of the [Custom-OpenViBE-Scenarios branch](https://github.com/faheemersh/Senior_Design_Dry_EEG_BCI/tree/Custom-OpenViBE-Scenarios).
+1. Setup OpenViBE if you have not already. Follow [this link](http://openvibe.inria.fr/drivers-openbci/) from OpenViBE's website or [this link](http://docs.openbci.com/3rd%20Party%20Software/03-OpenViBE) from OpenBCI's website. The instructions have also been copied to the README of the [Custom-OpenViBE-Scenarios branch](https://github.com/faheemersh/Senior_Design_Dry_EEG_BCI/tree/Custom-OpenViBE-Scenarios) should the link be removed/changed.
 
-Board and Dongle
+2. Turn on the Cyton Board and plug in the dongle to the computer.
 <a href="https://drive.google.com/uc?export=view&id=1j67-qf7PX4X78ROHtoZyYRjv-Qr06ktU"><img src="https://drive.google.com/uc?export=view&id=1j67-qf7PX4X78ROHtoZyYRjv-Qr06ktU" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
 Stopping the prediction
