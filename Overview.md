@@ -1,4 +1,4 @@
-# Overview
+# Brain computer interface (BCI) using dry electrode EEG
 This is a 2017/2018 Capstone Project from the Department of Biomedical Engineering at the University of Houston. The members of this team were Faheem Ershad, Ethan Hart, Zhihe (Harrison) Zhao, and Kaitlyn Robinson. Their advisors were Dr. Sridhar Madala, CEO of Indus Instruments (Webster, TX) and Dr. Joe Francis, Associate Professor in the Department of Biomedical Engineering at the University of Houston (Houston, TX).
 
 The objective of this project was to create a working brain-computer interface (BCI) that combines
