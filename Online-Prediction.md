@@ -6,6 +6,8 @@ Note: this is just for the Two Binary classifiers version, the Left/Right versio
 2. Turn on the Cyton Board and plug in the dongle to the computer.
 <a href="https://drive.google.com/uc?export=view&id=1j67-qf7PX4X78ROHtoZyYRjv-Qr06ktU"><img src="https://drive.google.com/uc?export=view&id=1j67-qf7PX4X78ROHtoZyYRjv-Qr06ktU" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
+3. Run the OpenViBE acquisition program. Click on connect, then play. There should be a red LED on the dongle beside the blue LED. <a href="https://drive.google.com/uc?export=view&id=1W15tFUlFO_pn1stFJ6xP6fyY_T0ZAkSM"><img src="https://drive.google.com/uc?export=view&id=1W15tFUlFO_pn1stFJ6xP6fyY_T0ZAkSM" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+
 Stopping the prediction
 <a href="https://drive.google.com/uc?export=view&id=1xYegIUzcTx6RC5LyF18V1NoT5nrvob10"><img src="https://drive.google.com/uc?export=view&id=1xYegIUzcTx6RC5LyF18V1NoT5nrvob10" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
@@ -21,8 +23,7 @@ OpenViBE Scenario
 OpenViBE Designer Open
 <a href="https://drive.google.com/uc?export=view&id=1sVQe7BljVZlJva6f-jdW7eKV90dHGkOk"><img src="https://drive.google.com/uc?export=view&id=1sVQe7BljVZlJva6f-jdW7eKV90dHGkOk" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
-OpenViBE Connection
-<a href="https://drive.google.com/uc?export=view&id=1W15tFUlFO_pn1stFJ6xP6fyY_T0ZAkSM"><img src="https://drive.google.com/uc?export=view&id=1W15tFUlFO_pn1stFJ6xP6fyY_T0ZAkSM" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+
 
 During Training Session
 <a href="https://drive.google.com/uc?export=view&id=1ERe0BNmEwhcMjj2zQIHVH5-bdNECD2v8"><img src="https://drive.google.com/uc?export=view&id=1ERe0BNmEwhcMjj2zQIHVH5-bdNECD2v8" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
