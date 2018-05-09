@@ -9,7 +9,7 @@ shown below.
 <a href="https://drive.google.com/uc?export=view&id=17JgiN9Oklb_0ahZ4sjNe4YM8FT2ThyS7"><img src="https://drive.google.com/uc?export=view&id=17JgiN9Oklb_0ahZ4sjNe4YM8FT2ThyS7" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
 ## Hardware
-* 3D printed headset connected to a Cyton Biosensing board (32 bit, 8 channel) with 5 reusable, spiky, dry electrodes 
+* 3D printed headset connected to a Cyton Biosensing board (32 bit, 8 channel) with 5 reusable, spiky, dry electrodes over Fc1, Fc2, C3, C4, and Cz from the 10-20 system for EEG
 * Cyton board connects to PC via USB RFDuino radio dongle
 
 ## Software
