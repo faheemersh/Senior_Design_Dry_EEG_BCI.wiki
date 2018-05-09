@@ -1,0 +1,1 @@
+The guide below shows how to compare the training session and online prediction data from the trained linear SVM classifiers. Again, this is for the Two Binary Classifiers version, but the procedure for Left/Right version is the same.
