@@ -8,22 +8,22 @@ Note: this is just for the Two Binary classifiers version, the Left/Right versio
 
 3. Run the OpenViBE acquisition program. Click on connect, then play. There should be a red LED on the dongle beside the blue LED. <a href="https://drive.google.com/uc?export=view&id=1W15tFUlFO_pn1stFJ6xP6fyY_T0ZAkSM"><img src="https://drive.google.com/uc?export=view&id=1W15tFUlFO_pn1stFJ6xP6fyY_T0ZAkSM" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
-4. Run the OpenViBE Designer. Click on File, then open. Navigate to the path shown below.
+4. Download [this scenario](https://github.com/faheemersh/Senior_Design_Dry_EEG_BCI/blob/Custom-OpenViBE-Scenarios/mi-csp-0-signal-monitoring-openbci.xml) which has been customized from the provided OpenViBE scenarios and save it in the directory shown in the screenshot below. Run the OpenViBE Designer. Click on File, then open. Navigate to the path shown below, select the scenario you downloaded, and then click open. 
 <a href="https://drive.google.com/uc?export=view&id=1sVQe7BljVZlJva6f-jdW7eKV90dHGkOk"><img src="https://drive.google.com/uc?export=view&id=1sVQe7BljVZlJva6f-jdW7eKV90dHGkOk" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
-OpenViBE Scenario
+5. This is what the customized scenario looks like. You'll notice that when comparing this to the original file, the channel selector, two temporal filters (Notch for 60 Hz, Bandpass between 8-30 Hz), and LSL Export (Gipsa) boxes have been added. 
 <a href="https://drive.google.com/uc?export=view&id=1Zg7cNKB49mJbMSldHkS_g01OVfMIgJ9c"><img src="https://drive.google.com/uc?export=view&id=1Zg7cNKB49mJbMSldHkS_g01OVfMIgJ9c" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
-Running OpenViBE Scenario
+6. Click on the play icon to run the scenario. Wait until the raw and filtered signals show up. Once the raw signals can be observed and appear to be stable, move on to the next step.
 <a href="https://drive.google.com/uc?export=view&id=1bMHwVHArgAuFCJQ9NLxQiuZYAwmdUemy"><img src="https://drive.google.com/uc?export=view&id=1bMHwVHArgAuFCJQ9NLxQiuZYAwmdUemy" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
-Display Scaling
+7. The Cursor Control GUI was made to work with 100% scaling. Different computers will have different recommended scaling, but change your scaling to 100% if it isn't already that. For Windows user (specifically Windows 10), go to the desktop screen, right-click, select Display Settings, and choose 100% under the Scale and layout section.
 <a href="https://drive.google.com/uc?export=view&id=1njW3f6zLTjqzvl0cjqUHtIq6ln_NvncP"><img src="https://drive.google.com/uc?export=view&id=1njW3f6zLTjqzvl0cjqUHtIq6ln_NvncP" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
-Running the cursor control
+8. Download all the cursor control files from the Two Binary Classifiers folder in the [Cursor-control branch](https://github.com/faheemersh/Senior_Design_Dry_EEG_BCI/tree/Cursor-control). Open CursorMovement.m in MATLAB (using R2018a at the time of writing). Then run the script. 
 <a href="https://drive.google.com/uc?export=view&id=1JsW5LvW8oK4aEnSem19Zlw-xVMEiEHD4"><img src="https://drive.google.com/uc?export=view&id=1JsW5LvW8oK4aEnSem19Zlw-xVMEiEHD4" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
-Changing Training Time
+9. Download all the files in the Two Binary Classifiers folder in the [Online-Training-and-Prediction branch](https://github.com/faheemersh/Senior_Design_Dry_EEG_BCI/tree/Online-Training-and-Prediction). Open another instance of MATLAB. Then open the file SynchronousNLRClassifierFinal.m, which was built using the ReceiveData.m example provided in the Lab Streaming Layer (LSL) MATLAB examples. This step assumes that you have LSL setup. If you do not have this setup, please see the [Streaming-via-LSL branch](https://github.com/faheemersh/Senior_Design_Dry_EEG_BCI/tree/Streaming-via-LSL). To change the training time, alter the variables trialtime, traintime (recommended to be a multiple of trialtime*numtrials plus 1), and startprediction (recommended to be a multiple of plus 8). These additions account for a one second delay of the training to start and allow enough time for the classifier to be trained between training and prediction.
 <a href="https://drive.google.com/uc?export=view&id=15JEvcB-kZYV4KpnLQ-vULHJco9_DJGjB"><img src="https://drive.google.com/uc?export=view&id=15JEvcB-kZYV4KpnLQ-vULHJco9_DJGjB" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
 During Training Session
