@@ -21,8 +21,4 @@ Two versions of classifiers were made for online prediction of left/right/non- h
 
 <a href="https://drive.google.com/uc?export=view&id=1kDKubkP4cgarniRMK6AgXolWQsinDjSh"><img src="https://drive.google.com/uc?export=view&id=1kDKubkP4cgarniRMK6AgXolWQsinDjSh" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
-Next, view the following Wiki pages in this order:
-
-1. Branches
-2. Online Prediction
-3. Analysis
+Check out the <a href="https://github.com/faheemersh/Senior_Design_Dry_EEG_BCI/wiki/Branches">Branches</a> Wiki page next!
