@@ -34,3 +34,5 @@ This guide details the procedure for running the final version of our code devel
 
 12. To stop the prediction, you will have to try to use your trackpad/mouse to pause the code in MATLAB or navigate to the OpenViBE acquisition/designer programs and stop/close them. If you have a touch screen, it will be easier to go back the the OpenViBE acquisition window and disconnect. That's it! To analyze the data from the training session and online prediction (feature v. feature plot), see the Analysis page.
 <a href="https://drive.google.com/uc?export=view&id=1xYegIUzcTx6RC5LyF18V1NoT5nrvob10"><img src="https://drive.google.com/uc?export=view&id=1xYegIUzcTx6RC5LyF18V1NoT5nrvob10" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+
+You've got some data now. Time for the <a href="https://github.com/faheemersh/Senior_Design_Dry_EEG_BCI/wiki/Analysis">Analysis</a> Wiki page!
