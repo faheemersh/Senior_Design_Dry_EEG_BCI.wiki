@@ -12,3 +12,5 @@ The repository contains the following branches with their respective description
 * Streaming via LSL: Setting up the lab streaming layer from the Schwartz Center for Computational Neuroscience at the University of San Diego with our OpenBCI headset.
 * Validation: External triggering experiment to observe Visually Evoked Potentials (VEP) using our headset.
 * Streaming to MATLAB directly from Serial Port: Experimenting with a method of streaming data into MATLAB.
+
+Now, let's get into the good stuff: <a href="https://github.com/faheemersh/Senior_Design_Dry_EEG_BCI/wiki/Online-Prediction">Online Prediction</a>
