@@ -20,3 +20,9 @@ shown below.
 Two versions of classifiers were made for online prediction of left/right/non- hand movement. The first was a left/right classifier. The second had a not moving/moving classifier followed by a left/right classifier. The diagram for this is shown here.
 
 <a href="https://drive.google.com/uc?export=view&id=1kDKubkP4cgarniRMK6AgXolWQsinDjSh"><img src="https://drive.google.com/uc?export=view&id=1kDKubkP4cgarniRMK6AgXolWQsinDjSh" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+
+Next, view the following Wiki pages in this order:
+
+1. Branches
+2. Online Prediction
+3. Analysis
