@@ -1,4 +1,4 @@
-Welcome to the our wiki! Please navigate the wiki pages using the sidebar to the right, in this recommended order:
+Welcome to the our wiki! Please navigate the pages using the sidebar to the right, in this recommended order:
 
 1. Overview
 2. Branches
