@@ -12,6 +12,6 @@ The repository contains the following branches with their respective description
 * [Streaming via LSL](https://github.com/faheemersh/Senior_Design_Dry_EEG_BCI/tree/Streaming-via-LSL): Setting up the lab streaming layer from the Schwartz Center for Computational Neuroscience at the University of San Diego with our OpenBCI headset.
 * [Validation](https://github.com/faheemersh/Senior_Design_Dry_EEG_BCI/tree/Validation): External triggering experiment to observe Visually Evoked Potentials (VEP) using our headset.
 * [Streaming to MATLAB directly from Serial Port](https://github.com/faheemersh/Senior_Design_Dry_EEG_BCI/tree/Streaming-to-Matlab-directly-from-Serial-Port): Experimenting with a method of streaming data into MATLAB.
-*[Custom OpenViBE Scenarios](https://github.com/faheemersh/Senior_Design_Dry_EEG_BCI/tree/Custom-OpenViBE-Scenarios): These were modified from existing scenarios for our specific application. 
+* [Custom OpenViBE Scenarios](https://github.com/faheemersh/Senior_Design_Dry_EEG_BCI/tree/Custom-OpenViBE-Scenarios): These were modified from existing scenarios for our specific application. 
 
 Now, let's get into the more fun stuff: <a href="https://github.com/faheemersh/Senior_Design_Dry_EEG_BCI/wiki/Online-Prediction">Online Prediction</a>
