@@ -1,9 +1,9 @@
 # Brain computer interface (BCI) using dry electrode EEG
-This is a 2017/2018 Capstone Project from the Department of Biomedical Engineering at the University of Houston. The members of this team were Faheem Ershad, Ethan Hart, Zhihe (Harrison) Zhao, and Kaitlyn Robinson. Their advisors were Dr. Sridhar Madala, CEO of Indus Instruments (Webster, TX) and Dr. Joe Francis, Associate Professor in the Department of Biomedical Engineering at the University of Houston (Houston, TX).
+This is a 2017/2018 Capstone Project from the Department of Biomedical Engineering at the University of Houston. The members of this team were Faheem Ershad, Ethan Hart, Zhihe (Harrison) Zhao, and Kaitlyn Robinson. Their advisors were Dr. Sridhar Madala, CEO of Indus Instruments (Webster, TX) and Dr. Joe Francis, Associate Professor in the Department of Biomedical Engineering at the University of Houston (Houston, TX). Mohammad Badri, Thinh Nguyen, and Tom Potter (graduate students at the time of writing) provided unwavering support to the group throughout the duration of the project and we thank them and our advisors for their guidance.
 
 The objective of this project was to create a working brain-computer interface (BCI) that combines
 a dry-electrode EEG headset and online/offline classifier algorithms to control a computer cursor. The
-classifier algorithms will extract relevant features from the EEG data using PSD (Power Spectral Density) and CSP (Common Spatial Patterns) and then classify with SVM (Support Vector Machines). An overview of the final process is
+classifier algorithms will extract relevant features from the EEG data using PSD (Power Spectral Density) and CSP (Common Spatial Patterns) and then classify with SVMs (Support Vector Machines). An overview of the final process is
 shown below. 
 
 <a href="https://drive.google.com/uc?export=view&id=17JgiN9Oklb_0ahZ4sjNe4YM8FT2ThyS7"><img src="https://drive.google.com/uc?export=view&id=17JgiN9Oklb_0ahZ4sjNe4YM8FT2ThyS7" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
